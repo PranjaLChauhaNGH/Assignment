@@ -1,0 +1,10 @@
+{
+  "build": {
+    "builder": "NIXPACKS",
+    "buildCommand": "cd frontend && npm install && npm run build",
+    "outputDir": "frontend/dist"
+  },
+  "run": {
+    "command": "cd backend && npm install && npm start"
+  }
+}
